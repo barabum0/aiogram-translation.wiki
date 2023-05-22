@@ -44,19 +44,21 @@ from aiogram_translation.models import BaseTranslationBuilder
   
   
 class BaseTranslation(BaseTranslationBuilder): 
-    echo: str
+    echo: str  # BaseTranslation is not necessary, but it will be easier for you
   
   
 class English(BaseTranslation): 
-    key = "en" 
+    key = "en"  # This key is an IETF language tag
     name = "English" 
   
     echo = "You typed: {echo}"
   
   
 class Russian(BaseTranslation): 
-    key = "ru" 
+    key = "ru"  # IETF language tag
     name = "Русский (Russian)" 
   
     echo = "Вы написали: {echo}"
 ```
+
+_Note: keys are [IETF tags](https://en.wikipedia.org/wiki/IETF_language_tag#List_of_common_primary_language_subtags)_
