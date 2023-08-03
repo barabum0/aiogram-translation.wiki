@@ -9,7 +9,7 @@ Not many people can translate their bot to all 70+ languages, so you can link on
 ```python
 translator.include([
     English(),
-    Ukrainian(linked_to_key="ru"),  # Russian will become Ukrainian, instead of default language
+    Ukrainian.link_to("ru"),  # Russian will become Ukrainian, instead of default language
     Ukrainian()
 ])
 ```
