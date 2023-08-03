@@ -2,7 +2,7 @@
 ## Installation
 Install with pip:
 ```shell
-pip install --extra-index-url https://pypi.sushka.dev/simple/ aiogram_translation
+python -m pip install -U aiogram-translation
 ```
 
 ## Creating a simple echo bot
