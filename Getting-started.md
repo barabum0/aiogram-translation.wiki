@@ -44,7 +44,7 @@ from aiogram_translation.models import BaseTranslationBuilder
   
   
 class BaseTranslation(BaseTranslationBuilder): 
-    echo: str  # BaseTranslation is not necessary, but it will be easier for you
+    echo: str  # BaseTranslation is not necessary, but it will be easier for you and for IDE
   
   
 class English(BaseTranslation): 
